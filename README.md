@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,50:0b3d91,100:00b4d8&text=Ali%20ElBassiony&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Sales%20Engineer%20%40%20Cohesity%20%E2%80%A2%20Homelab%20Builder&descAlignY=60&descSize=18" alt="Ali ElBassiony" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,50:0b3d91,100:00b4d8&text=Ali%20ElBassiony&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Senior%20Sales%20Engineer%20%40%20Cohesity%20%E2%80%A2%20Homelab%20Builder&descAlignY=60&descSize=18" alt="Ali ElBassiony" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ### About me
 
-- 🛡️ **Sales Engineer at [Cohesity](https://www.cohesity.com)**, covering the UAE and Oman — helping organisations protect, secure and recover their data.
+- 🛡️ **Senior Sales Engineer at [Cohesity](https://www.cohesity.com)**, covering the UAE and Oman — helping organisations protect, secure and recover their data.
 - 🏠 Run a full **homelab**: Proxmox cluster, Kubernetes, NAS, self-hosted media, DNS and VPN — my test bench for everything I pitch.
 - 🤖 **Not a developer — a builder.** I use AI to create the tools I need for **Android TV, macOS and Windows** when the existing ones don't do the job.
 - 🌱 Publishing a new project here regularly — watch this space.
