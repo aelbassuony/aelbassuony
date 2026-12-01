@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00B4D8&center=true&vCenter=true&width=640&lines=Data+protection+%26+cyber+resilience;Proxmox+%E2%80%A2+Docker+%E2%80%A2+Kubernetes;Building+apps+for+Android%2C+macOS+%26+Windows;UAE+%26+Oman+%F0%9F%87%A6%F0%9F%87%AA+%F0%9F%87%B4%F0%9F%87%B2" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00B4D8&center=true&vCenter=true&width=640&lines=Data+Protection+%26+Cyber+Resilience;Proxmox+%E2%80%A2+Docker+%E2%80%A2+Kubernetes;Building+apps+for+Android%2C+macOS+%26+Windows;UAE+%26+Oman+%F0%9F%87%A6%F0%9F%87%AA+%F0%9F%87%B4%F0%9F%87%B2" alt="Typing intro" />
 </p>
 
 <p align="center">
