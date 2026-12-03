@@ -74,6 +74,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | [**Download Manager**](https://github.com/aelbassuony/download-manager) | Free IDM alternative for Windows: grabs videos from websites and takes over browser downloads. Fast, resumable, no admin rights. | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust) ![Windows](https://img.shields.io/badge/-Windows-0078D6?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNDUgOS43NSAyLjF2OS40NUgwem0xMC45NS0xLjVMMjQgMHYxMS40SDEwLjk1ek0wIDEyLjZoOS43NXY5LjQ1TDAgMjAuN3ptMTAuOTUgMEgyNFYyNGwtMTMuMDUtMS44eiIvPjwvc3ZnPg==) |
+| [**ASUS TUF FX504 Hackintosh**](https://github.com/aelbassuony/ASUS-TUF-FX504-Hackintosh) | OpenCore EFI that runs macOS Tahoe 26 on the ASUS TUF FX504 laptop: Wi-Fi, Bluetooth, sound, trackpad and sleep working, NVIDIA switched off. | ![OpenCore](https://img.shields.io/badge/-OpenCore-555555?style=flat-square) ![macOS](https://img.shields.io/badge/-macOS_Tahoe-000000?style=flat-square&logo=apple) |
 
 ### GitHub activity
 
